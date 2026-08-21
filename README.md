@@ -1,4 +1,4 @@
-my first project in git
+This line was changed in conflict-test branch
 
 kvfbsihfbkJ
 
